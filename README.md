@@ -35,11 +35,6 @@ npm start
 # npm run dev (if you use nodemon)
 ```
 
-## Git
-Initial commit: `Initial commit - Health Connect full-stack project`
 
-Remote repository:
-`https://github.com/HarshithaKovvuri-04/Health-connect.git`
 
-## Contribution
-Contributions are welcome. Please open issues or PRs describing bug fixes or enhancements.
+
